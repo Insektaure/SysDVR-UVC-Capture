@@ -289,7 +289,7 @@ as the last resort.
   grc:d path supports HOS 5.0+. The native path inherits SFT's range; grc:d
   remains the fallback everywhere else.
 - A is built against libstratosphere and must be rebuilt per Atmosphère
-  release. B can stay on libnx. A is pinned to **Atmosphère 1.12.2** (firmware 23.5.0), which
+  release. B can stay on libnx. A is pinned to **Atmosphère 1.12.3** (firmware 23.6.0), which
   needs libnx newer than the 4.12.0 release (`fsStorageForBatchRead*`, libnx
   PR #741): `tools/docker/Dockerfile` adds libnx from a pinned git commit to
   `devkitpro/devkita64`. A does not call `ams::CheckApiVersion()`, so an

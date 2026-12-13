@@ -12,7 +12,7 @@
 set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-AMS_TAG="${AMS_TAG:-1.12.2}"
+AMS_TAG="${AMS_TAG:-1.12.3}"
 AMS="$REPO/external/Atmosphere-$AMS_TAG"
 LIBNX_COMMIT="$(sed -n 's/^ARG LIBNX_COMMIT=//p' "$REPO/tools/docker/Dockerfile")"
 IMG="${DKP_IMG:-sysdvr-uvc/devkita64:${LIBNX_COMMIT:0:7}}"
